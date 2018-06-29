@@ -1,33 +1,33 @@
 <span dir="ltr" lang="en">The idea that esports could grow to become bigger than traditional sports seemed absurd just a decade ago. However, with the rate that gaming has grown over the past 20 years, it shouldn't be too unexpected. This is especially true considering the first generation of adult gamers is upon us because it is the first generation that really grew up on gaming. Below, we will be going over some of the top stats and facts about esports that proves it’s going to be astronomically big in terms of viewership and advertising.</span>
 
 <strong>Top Stats To Know About Esports</strong>
-<ol>
+<ul>
  	<li><strong> Major Events</strong></li>
-</ol>
+</ul>
 Believe it or not, but there have been huge events that have led to major turn outs when it comes to viewership worldwide already. In fact, in 2016 over 43 million people tuned into the League of Legends championship with a peak of concurrent viewers hitting as much as 14.7 million total. To put that value in perspective, game 7 of the 2016 NBA finals reached 44.5 million. Considering esports is really just getting started, it is showing huge potential for growth and advertising revenue for those looking to reach a specific younger demographic.
-<ol>
+<ul>
  	<li><strong> Millennial's Are Growing Up With Twitch</strong></li>
-</ol>
+</ul>
 The fact is, millennials are tuning into video game streamers much more than they are watching TV and movies. Because of this, the number of people that get interested in and tune into esports is only expected to rise. Amazon's Twitch reported that around 50% of millennial-aged Americans that are males watch some form of video game content on its platform. Because of this, you can tell that the industry potential for advertising outreach is there and only going to grow in the future. Along with this, over 22% of this segment already watch competitive esports which puts it around baseball and hockey in terms of outreach and demographics.
-<ol>
+<ul>
  	<li><strong> Viewer Retention</strong></li>
-</ol>
+</ul>
 Another significant reason you can see that esports is here to stay is because of the viewer retention that these competitive matches and <a href="https://www.rivalry.gg/matches/csgo-betting" target="_blank" rel="nofollow noopener">https://www.rivalry.gg</a> tournaments are able to achieve. While its good to get people to tune in even for a short while, it is worth even more to advertisers if people are tuning into the event and staying to watch the entire thing. According to PricewaterhouseCoopers, the retention rate for an esports broadcast sits around 1 hour and 24 minutes total. Because of this kind of elite retention, it offers advertisers a much more appealing base than even some traditional sports events and tournaments. Along with this, because a majority of the audience tunes in through Internet streaming services, there is even more direct targeting capabilities with digital ad placement and more. This is huge compared to the inherent limitations of standard broadcast television.
-<ol>
+<ul>
  	<li><strong> Professional Sports Recognize The Growth</strong></li>
-</ol>
+</ul>
 As the gaming culture continues to get intertwined with traditional sports, traditional sport owners are taking notice and spotting huge business opportunities. A lot of professional teams are jumping on board by singing their own professional esport players and assembling their own teams for various games. For instance, the New England Patriots owner Robert Kraft purchased a professional team for the Overwatch league and more owners are jumping on board at an alarming rate. In fact, several basketball teams/owners have purchased their own teams in the League of Legends league as well.
-<ol>
+<ul>
  	<li><strong> Growth Is Absurd</strong></li>
-</ol>
+</ul>
 When it comes to the level of growth, nothing is outpacing esports. The esports industry was expected to generate over $700 million in revenue in 2017 and be worth as much as $1.5 billion as soon as 2020. This means that the growth rate it is expected to achieve stands at around 29% which is unheard of when it comes to any type of sport. Along with this, these numbers do not include any sort of professional esports related gambling money which is expected to boost the industry by 4x that amount.
-<ol>
+<ul>
  	<li><strong> Competition Is Only Getting Better</strong></li>
-</ol>
+</ul>
 Just like any traditional sporting league, as the competition gets better and as stars get introduced to various leagues, you will only see more growth happening. People love high level competition. As gaming becomes increasingly competitive, more people are going to get into it with bigger personalities and it is going to end up getting much more of an engaged audience. This is especially true considering a lot of the gaming developers are specifically targeting the esports industry when they are developing their new games. Developers understand how big the industry is going to be and what kind of money they will be able to make if they were to get into the industry. This is pushing them to try to release games as a service over yearly releases so that the esports competitive scene can continue to grow and develop over time.
-<ol>
+<ul>
  	<li><strong> Audience Converts With Ads</strong></li>
-</ol>
+</ul>
 Another big reason why this particular industry is going to boom is because the target market not only grew up with ads, but they are extremely receptive to ads compared to other markets. In fact, a lot of the target demographic is willing and able to share information that will provide them with better optimized ad placement and results. The fact that the esport audience are so receptive to advertising and marketing means that there are huge opportunities for all kinds of brands in various industries and it is only going to continue to grow at a fast pace.
 
 Overall, there are plenty of different reasons why Esports is expected to become such a big part of the sporting scene. Not only are the traditional sport owners recognizing the growth potential, but they are beginning to invest big money into it. Along with this, gaming itself is becoming increasingly popular and mainstream as more of a younger audience grows up with gaming like generation Y. The esport competitive scene is an industry primed for huge growth potential and it is expected to become a big player because of it. There is simply no denying esports is here to stay. <a href="https://www.rivalry.gg/esports/csgo-gambling" target="_blank" rel="nofollow noopener">Click here</a> to learn more.
